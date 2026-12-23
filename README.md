@@ -1,4 +1,4 @@
-# Agentic AI Enabled Website
+# AI Finance Tracker
 
 This repository contains my learning journey for the **Agentic AI Enabled Website** track under the **LearnerSpace 2026** program by the ITC Web Team.
 
@@ -16,7 +16,7 @@ The repository is organized into four weekly projects:
 ## Folder Structure
 
 ```text
-Agentic-AI-Enabled-Website/
+ai-finance-tracker/
 ├── Week1/
 │   ├── index.html
 │   └── style.css
@@ -77,7 +77,7 @@ The Week 4 project is a **Finance Tracker Website** that allows users to:
 **Abhinav Verma**
 
 - [GitHub Profile](https://github.com/abhinavverma0907)
-- [Repository Link](https://github.com/abhinavverma0907/Agentic-AI-Enabled-Website)
+- [Repository Link](https://github.com/abhinavverma0907/ai-finance-tracker)
 
 ## Reference
 
